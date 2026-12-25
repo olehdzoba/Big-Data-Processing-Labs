@@ -11,6 +11,16 @@ Lab assignments for the Big Data Processing course at TU Delft.
 | 3 | Spark | Processing data with Apache Spark in Scala, using RDDs, DataFrames and Spark SQL. |
 | 4 | Flink | Stream processing of GitHub commit data with Apache Flink, covering state, windows, joins and complex event processing (CEP). |
 
+## Data files
+
+The datasets are stored compressed (`.gz`). Unzip them before running the Spark or Flink code, from the repo root:
+
+```bash
+gunzip -k flink/data/*.json.gz spark/data/*.json.gz
+```
+
+On Windows, you can extract them with [7-Zip](https://www.7-zip.org/) into the same folder.
+
 ## Contributors
 
 - Oleh Dzoba
